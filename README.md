@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Sibercat! 👋
 
-<!--
-**sibercat/sibercat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer specializing in C#, Python, and game-related infrastructure. I build the tools that keep game servers running and help modders stay organized.
 
-Here are some ideas to get you started:
+### 🛠️ What I'm working on
+- **Game Server Management:** Developing feature-rich launchers for *The Isle: Evrima* and *Enshrouded*.
+- **Conan Exiles Tools:** Maintaining **MushiForge** (visual script editor) and specialized cleanup utilities.
+- **ExilesExtreme:** Managing the infrastructure and technical side of the ExilesExtreme community.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skillset
+- **Languages:** C#, Python, C++, SQL
+- **Frameworks:** .NET 10, WPF, PyQt6
+- **Specialties:** Database Analysis, Reverse Engineering, API Integrations, and UE4/UE5 asset management.
+
+### 🔗 Connect with me
+- 🌐 **Website:** [exee.site](https://exee.site)
+- ☕ **Support my work:** [Ko-fi](https://ko-fi.com/sibercat)
+- 💬 **Discord:** [Join the Community](https://discord.gg/Q7UnY8T)
+
+---
+
+*“I build the bridge between the game and the server owner.”*
