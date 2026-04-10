@@ -8,9 +8,6 @@ I specialize in building specialized software that bridges the gap between compl
 
 ### 🛠️ What I'm working on
 - **Cloud & DevOps:** Developing **S3 Lite**, a lightweight C# manager for AWS S3 bucket administration (streamlining bucket operations without the bloat).
-- **Game Server Infrastructure:** Maintaining feature-rich dedicated server managers for *The Isle: Evrima* and *Enshrouded*.
-- **Conan Exiles Tools:** Architect of **MushiForge** (visual node-based script editor) and specialized UE4/UE5 modding utilities.
-- **ExilesExtreme:** Managing the technical backend and infrastructure for the ExilesExtreme community.
 
 ### 💻 Technical Skillset
 - **Languages:** C# (.NET 10), Python, C++, SQL
