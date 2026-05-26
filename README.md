@@ -7,7 +7,7 @@ I specialize in building specialized software that bridges the gap between compl
 ---
 
 ### 🛠️ What I'm working on
-- **Cloud & DevOps:** Developing **S3 Lite**, a lightweight C# manager for AWS S3 bucket administration (streamlining bucket operations without the bloat).
+- **Dune Awakening - Server Manager**.
 
 ### 💻 Technical Skillset
 - **Languages:** C# (.NET 10), Python, C++, SQL
