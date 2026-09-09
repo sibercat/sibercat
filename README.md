@@ -10,7 +10,7 @@ I specialize in building specialized software that bridges the gap between compl
 - **Dune Awakening - Server Manager**.
 
 ### 💻 Technical Skillset
-- **Languages:** C# (.NET 10), Python, C++, SQL
+- **Languages & AI: ** C# (.NET 10), Python, C++, SQL, Claude, OpenAi (Prompt Engineering & Architecture)
 - **Front-End/UI:** WPF (XAML), PyQt6
 - **Cloud/Backend:** AWS (S3, CloudFront, Route 53), API Integrations
 - **Specialties:** Reverse Engineering, Database Analysis, and Game Asset Management.
