@@ -18,4 +18,4 @@ I specialize in building specialized software that bridges the gap between compl
 ### 🔗 Connect with me
 - 🌐 **Website:** [exee.site](https://exee.site)
 - ☕ **Support my work:** [Ko-fi](https://ko-fi.com/sibercat)
-- 💬 **Discord:** [Join the Community](https://discord.gg/Q7UnY8T)
+- 💬 **Discord:**
